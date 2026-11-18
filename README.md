@@ -19,7 +19,7 @@
 	author_gitHub: japinol7
 	author_twitter: @japinol
 	requirements: pygame
-	Python requires: 3.13 or greater.
+	Python requires: 3.15 or greater.
 
 
 ## Rules and user guide

@@ -9,7 +9,7 @@ setup(
     long_description="Tic Tac Toe",
     url='https://github.com/japinol7/tictactoe',
     packages=['tictactoe'],
-    python_requires='>=3.13',
+    python_requires='>=3.15',
     install_requires=['pygame-ce'],
     entry_points={
         'console_scripts': [
